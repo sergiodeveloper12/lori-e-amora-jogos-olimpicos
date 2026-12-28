@@ -4,6 +4,18 @@ Um jogo de Olimpíadas completo, feito em **HTML, CSS e JavaScript** em um únic
 
 Escolha seu atleta, dispute as modalidades, some medalhas e tente terminar no topo do quadro!
 
+## 📸 Prints do jogo
+
+![Tela inicial](https://muse.ai/files/1158043160726859/1154197894255891/kxpmichoooo23ljokd3skhib/tela-inicial.png)
+
+| Escolha seu personagem | As 15 modalidades |
+|---|---|
+| ![Seleção de personagem](https://muse.ai/files/1158043160726859/1235263762406302/ysrtbu8gmpgei4o4k8s53nut/selecao-personagem.png) | ![Grade de modalidades](https://muse.ai/files/1158043160726859/1852377863143475/ge64ztvyidslc63rovgxqmko/modalidades.png) |
+| 🏎️ Fórmula 1 | ⚽ Futebol |
+| ![Fórmula 1](https://muse.ai/files/1158043160726859/2268500227402457/a90bivhf01mwjsljagjfl5u7/formula-1.png) | ![Futebol](https://muse.ai/files/1158043160726859/1635947411551418/hgvy70xw3r3g3rcir90fr0iv/futebol.png) |
+| ⛳ Golfe | 🥋 Judô |
+| ![Golfe](https://muse.ai/files/1158043160726859/1671249737277788/trr60kig3cpqioenero1hhng/golfe.png) | ![Judô](https://muse.ai/files/1158043160726859/1193598963166059/oqqtod6b67li17eqp2c9d35o/judo.png) |
+
 ## 🎮 Como jogar
 
 Basta abrir o arquivo [`index.html`](index.html) em qualquer navegador — no celular, no tablet ou no computador. O jogo se ajusta sozinho à tela, na horizontal ou na vertical.
